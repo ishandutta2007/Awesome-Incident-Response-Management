@@ -51,7 +51,7 @@ The dedicated incident response and management software market is valued at roug
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
 - **[Uptime Kuma (`louislam/uptime-kuma`)](https://github.com/louislam/uptime-kuma)** [![GitHub Repo stars](https://img.shields.io/github/stars/louislam/uptime-kuma?style=social&color=white)](https://github.com/louislam/uptime-kuma/stargazers)  
   MIT-licensed self-hosted monitoring and status page tool supporting HTTP(s)/TCP/DNS/Docker health checks and 90+ notification integrations (Slack, Telegram, Discord, webhooks).
